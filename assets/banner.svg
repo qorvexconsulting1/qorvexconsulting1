@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-label="Qorvex. Break your AI agents before someone else does.">
+<style>
+text{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+.esc{animation:e 5s ease-in-out infinite}
+.ring{animation:r 5s ease-in-out infinite}
+@keyframes e{0%,15%{transform:translate(-88px,52px)}55%,85%{transform:none}100%{transform:translate(-88px,52px)}}
+@keyframes r{0%,30%{stroke:#5b6b8c}55%,85%{stroke:#ff4b3e}100%{stroke:#5b6b8c}}
+@media (prefers-reduced-motion:reduce){.esc,.ring{animation:none}}
+</style>
+<rect width="1280" height="400" rx="14" fill="#0d1424"/>
+<text x="72" y="146" font-size="92" font-weight="800" fill="#fff" letter-spacing="-3">Qorvex</text>
+<text x="74" y="214" font-size="35" font-weight="600" fill="#fff">Break your AI agents</text>
+<text x="74" y="258" font-size="35" font-weight="600" fill="#fff">before someone else does.</text>
+<text x="74" y="322" font-size="24" fill="#a3b0ca">Open-source tools to test, guard and build AI agents</text>
+<g fill="none" stroke-width="3">
+<circle class="ring" cx="985" cy="212" r="138" stroke="#ff4b3e" stroke-dasharray="12 9"/>
+<g stroke="#5b6b8c"><path d="M985 212L915 150M985 212L915 280M985 212L1040 290M985 212L1052 157"/></g>
+</g>
+<circle cx="985" cy="212" r="24" fill="#fff"/>
+<g fill="#a3b0ca"><circle cx="915" cy="150" r="14"/><circle cx="915" cy="280" r="14"/><circle cx="1040" cy="290" r="14"/><circle cx="1052" cy="157" r="14"/></g>
+<g class="esc"><circle cx="1140" cy="105" r="28" fill="#ff4b3e" opacity=".22"/><circle cx="1140" cy="105" r="15" fill="#ff4b3e"/></g>
+</svg>
